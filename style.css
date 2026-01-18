@@ -1,0 +1,42 @@
+.box div{
+    width: 100px;
+    height: 80px;
+    padding: 10px;
+    text-align: center;
+    line-height: 80px;
+}
+.box1{
+background-color: rgb(243, 220, 190);
+ border: 2px solid black;
+transition: 5s ease 0s;
+
+}
+.box2{
+background-color: rgb(201, 235, 191);
+ border: 2px solid black;
+margin-top: 10px;
+transition:  5s linear 1s;
+
+}
+.box3{
+background-color: rgb(142, 204, 215);
+ border: 2px solid black;
+margin-top: 10px;
+transition: 5s ease-in 2s;
+}
+.box4{
+background-color: rgb(217, 161, 241);
+ border: 2px solid black;
+margin-top: 10px;
+transition:  5s ease-out 3s;
+}
+.box5{
+background-color: rgb(219, 144, 204);
+ border: 2px solid black;
+margin-top: 10px;
+transition: 5s ease-in-out 4s;
+}
+
+.box:hover div{
+    width: 100vw;
+} 
